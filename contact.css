@@ -1,0 +1,230 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+html{
+  scroll-behavior: smooth;
+}
+header span{
+  color: blue;
+}
+header{
+  display: flex;
+  top: 0;
+  left: 0;
+  height: 100px;
+  justify-content: space-between;
+  padding: 0 50px;
+  align-items: center;
+  position: fixed;
+  z-index: 10;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+}
+nav{
+  display: flex;
+  gap: 30px;
+}
+html{
+  scroll-behavior: smooth;
+}
+header span{
+  color: blue;
+}
+header{
+  display: flex;
+  top: 0;
+  left: 0;
+  height: 100px;
+  justify-content: space-between;
+  padding: 0 50px;
+  align-items: center;
+  position: fixed;
+  z-index: 10;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 1.0);
+  text-decoration: none;
+}
+nav a {
+  color:white;
+  text-decoration:none;
+  margin-left:1rem;
+  font-weight:600;
+  padding:0.45rem 0.35rem;
+  position:relative;
+}
+nav a::after {
+  content: "";
+  position:absolute;
+  left:0;
+  bottom:-0.2rem;
+  width:0%;
+  height:2px;
+  background:#0077B6;
+  transition: width .25s ease;
+}
+nav a:hover::after { width:100%; }
+
+header a{
+  color: black;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.hero{
+  position: relative;
+  height: 70vh;
+  background-image: url('https://studyin-uzbekistan.uz/media/uploads/2024/05/21/1_sxIRDl0.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  z-index: 1;
+  flex-direction: column;
+}
+.legend {
+  
+}
+.legend h2 {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+.legend h2{
+  text-align: center;
+
+}
+.legend-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.legend-card {
+  background-color: #fff;
+  padding: 25px 20px;
+  border-radius: 10px;
+  width: 280px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.legend-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.legend-card p {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.legend-card span {
+  color: #333;
+  font-weight: bold;
+  font-size: 14px;
+}
+.trip-card {
+  display: flex;
+  justify-content:center;
+  flex-wrap: wrap;
+  align-items: center;
+  background-color: #fff;
+  gap: 30px;
+}
+
+.trip-card img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.trip-info {
+  width: 350px;
+}
+
+textarea, input {
+  width: 100%;
+}
+
+.form-btn{
+  background-color:#0077B6;
+  color: white;
+  width: 100%;
+  height: 35px;
+  border: none;
+
+}
+
+.tepa-qismi{
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+}
+
+
+
+
+footer {
+  background-color: #0B1220;
+  color: white;
+  font-size: 15px;
+  width: 100%;
+  padding: 50px;
+}
+.paski-qismi{
+flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap:15px;
+    padding: 20px;
+}
+footer a{
+  color: white;
+}
+.beck-to-top{
+  position: fixed;
+  right: 1rem;
+  bottom: 1.5rem;
+  width: 40px;
+  height: 40px;
+  background-color: #0077B6;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+
+
+
+@media (max-width: 768px){
+  .hero {
+    text-align: center;
+  }
+
+  .tepa-qismi {
+    flex-direction: column;
+    text-align: center;
+  }
+header {
+    width: 100vw;
+    overflow-x: hidden;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+
+
+
+}
